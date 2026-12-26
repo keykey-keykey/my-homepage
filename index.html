@@ -2,10 +2,142 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>はじめてのホームページ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Homepage</title>
+  <style>
+    /* 全体の基本設定 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* 上部ナビゲーション（ヘッダー） */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(0, 0, 0, 0.4);
+      color: #fff;
+      z-index: 100;
+    }
+    header .logo {
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 0.95rem;
+    }
+    header nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* メインビジュアル（ヒーローヘッダー） */
+    .hero {
+      height: 100vh; /* 画面いっぱいの高さ */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 0 20px;
+
+      /* ▼ 画像を用意するまでの仮背景（深い青のグラデーション） */
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+
+      /* ▼ 画像を用意したら、上の「background: linear-gradient...」を消して、下のコメント（/* と */）を外してください */
+      /*
+      background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('hero.jpg');
+      background-size: cover;
+      background-position: center;
+      */
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      letter-spacing: 0.05em;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      max-width: 600px;
+    }
+    .hero .btn {
+      display: inline-block;
+      padding: 12px 32px;
+      background-color: #ffffff;
+      color: #1e3c72;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+    .hero .btn:hover {
+      background-color: #e0e8f5;
+    }
+
+    /* 下部のコンテンツエリア */
+    section {
+      max-width: 900px;
+      margin: 80px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #1e3c72;
+    }
+    footer {
+      background-color: #222;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+    }
+  </style>
 </head>
 <body>
-  <h1>こんにちは！</h1>
-  <p>VS CodeとGitHubで作った最初のホームページです。</p>
+
+  <!-- 上部メニュー -->
+  <header>
+    <div class="logo">My Website</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- メインビジュアル（ヒーローヘッダー） -->
+  <div class="hero">
+    <h1>ようこそ、私のホームページへ</h1>
+    <p>ここにキャッチコピーやサイトの簡単な紹介文が入ります。あとで好きな背景画像に差し替えられます。</p>
+    <a href="#about" class="btn">詳しく見る</a>
+  </div>
+
+  <!-- コンテンツ部分 -->
+  <section id="about">
+    <h2>About（このサイトについて）</h2>
+    <p>VS CodeとGitHubを使って作成したホームページです。<br>ここに自己紹介や活動内容、趣味のことなどを自由に書いていきます。</p>
+  </section>
+
+  <footer>
+    &copy; 2026 My Website
+  </footer>
+
 </body>
 </html>
