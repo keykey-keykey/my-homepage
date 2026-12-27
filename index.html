@@ -78,9 +78,13 @@
     }
     .hero p {
       font-size: 1.25rem;
-      margin-bottom: 40px;
+      margin-bottom: 10px;
       max-width: 700px;
       color: #e2e8f0;
+    }
+    /* 2つ目の文章の下（ボタンとの距離）だけ元の 40px を保つ設定 */
+    .hero p:last-of-type {
+      margin-bottom: 40px;
     }
     .hero .btn {
       display: inline-block;
