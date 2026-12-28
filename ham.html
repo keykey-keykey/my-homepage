@@ -88,6 +88,55 @@
       font-size: 0.85rem;
       margin-top: 60px;
     }
+    /* ▼▼▼ ここから下を </style> のすぐ上に追加 ▼▼▼ */
+    .table-container {
+      width: 100%;
+      max-height: 600px; /* 縦に長くなりすぎないよう枠内でスクロール */
+      overflow: auto;
+      margin-top: 20px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+    }
+
+    .dxcc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+
+    .dxcc-table th, .dxcc-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      text-align: left;
+    }
+
+    .dxcc-table th {
+      background-color: #1e3a8a; /* .box h2 と同じ濃紺で統一 */
+      color: #ffffff;
+      font-weight: bold;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .dxcc-table tbody tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    .dxcc-table tbody tr:hover {
+      background-color: #e0f2fe;
+    }
+
+    /* コールサインの列（Mixed, CW, Phone, Digital）を見やすく等幅に */
+    .dxcc-table td:nth-child(n+3) {
+      font-family: Consolas, Monaco, monospace;
+      font-weight: 600;
+      color: #334155;
+    }
+    /* ▲▲▲ ここまで ▲▲▲ */
+
+
   </style>
 </head>
 <body>
@@ -107,7 +156,7 @@
   <main>
     <div class="box">
       <h2 style="text-align: center;">ARRL・DXCC Top of Honor Roll Award</h2>
-      <p>45年間のQSO記録p>
+      <p>45年間のQSO記録</p>
         <div class="table-container">
           <table class="dxcc-table">
             <thead>
