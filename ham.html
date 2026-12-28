@@ -91,10 +91,10 @@
 
     .table-container {
       width: 100%;
-      max-height: 600px; /* 縦に長くなりすぎないよう枠内でスクロール */
+      max-height: 600px;
       overflow: auto;
       margin-top: 20px;
-      border: 1px solid #94a3b8;
+      border: 1px solid #64748b;
       border-radius: 8px;
     }
 
@@ -107,14 +107,15 @@
 
     .dxcc-table th, .dxcc-table td {
       padding: 10px 12px;
-      border-bottom: 1px solid #cbd5e1;
+      border: 1px solid #94a3b8;
       text-align: left;
     }
 
     .dxcc-table th {
-      background-color: #1e3a8a; /* .box h2 と同じ濃紺で統一 */
+      background-color: #1e3a8a;
       color: #ffffff;
       font-weight: bold;
+      border-right: 1px solid #60a5fa;
       position: sticky;
       top: 0;
       z-index: 10;
@@ -127,19 +128,20 @@
     .dxcc-table tbody tr:hover {
       background-color: #bae6fd;
     }
-    
+
     .dxcc-table th:nth-child(n+3),
     .dxcc-table td:nth-child(n+3) {
       width: 110px;
       min-width: 110px;
     }
 
-  
     .dxcc-table td:nth-child(n+3) {
       font-family: Consolas, Monaco, monospace;
       font-weight: 600;
       color: #334155;
     }
+  </style>
+
   
   </style>
 </head>
